@@ -20,7 +20,7 @@ import {
 const data = [
   { label: 'India', value: 50000 },
   { label: 'USA', value: 35000 },
-  { label: 'Brazil', value: 10000 },``
+  { label: 'Brazil', value: 10000 },
   { label: 'Other', value: 5000 },
 ];
 
@@ -30,7 +30,7 @@ const countries = [
     value: 50,
     flag: <IndiaFlag />,
     color: 'hsl(220, 25%, 65%)',
-  },``
+  },
   {
     name: 'USA',
     value: 35,
